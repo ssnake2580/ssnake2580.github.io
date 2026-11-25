@@ -1,2 +1,6 @@
 [2m2026-11-25T02:27:14.969247Z[0m [32m INFO[0m [2mmcp_server_gdb[0m[2m:[0m Starting MCP GDB Server on port 8080
 [2m2026-11-25T02:27:15.375920Z[0m [32m INFO[0m [2mmcp_core::protocol[0m[2m:[0m Received notification: "notifications/initialized"
+[2m2026-11-25T08:47:18.330236Z[0m [32m INFO[0m [2mmcp_server_gdb[0m[2m:[0m Starting MCP GDB Server on port 8080
+[2m2026-11-25T08:47:18.428910Z[0m [32m INFO[0m [2mmcp_core::protocol[0m[2m:[0m Received notification: "notifications/initialized"
+[2m2026-11-25T08:48:25.873414Z[0m [32m INFO[0m [2mmcp_server_gdb[0m[2m:[0m Starting MCP GDB Server on port 8080
+[2m2026-11-25T08:48:26.124175Z[0m [32m INFO[0m [2mmcp_core::protocol[0m[2m:[0m Received notification: "notifications/initialized"

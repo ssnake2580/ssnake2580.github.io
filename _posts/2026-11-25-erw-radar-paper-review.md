@@ -5,13 +5,15 @@ categories:
   - 논문/컨퍼런스
 ---
 
-> **논문** Lingbo Zhao, Yuhui Zhang, Zhilu Wang, Fengkai Yuan, Rui Hou, *“ERW-Radar: An Adaptive Detection System against Evasive Ransomware by Contextual Behavior Detection and Fine-grained Content Analysis”*, NDSS Symposium 2025
+## 1. 논문 제목 및 학회명
+
+> **논문** Lingbo Zhao, Yuhui Zhang, Zhilu Wang, Fengkai Yuan, Rui Hou, *“ERW-Radar: An Adaptive Detection System against Evasive Ransomware by Contextual Behavior Detection and Fine-grained Content Analysis”*  
+> **학회명** NDSS Symposium 2025  
 > **링크** https://dx.doi.org/10.14722/ndss.2025.230349
-> **키워드** 랜섬웨어 탐지, 회피형 랜섬웨어, I/O 행위 분석, Transformer, χ² 검정
 
 ---
 
-## 0. 읽기 전에 정리해 본 질문
+## 2. 읽기 전에 정리해 본 질문
 
 논문을 본격적으로 읽기 전에, 제목과 초록만 보고 아래 세 가지를 먼저 정리해 보았습니다.
 
@@ -21,7 +23,7 @@ categories:
 
 ---
 
-## 1. 논문이 등장한 배경과 문제의식
+## 3. 논문이 등장한 배경과 문제의식
 
 ### 랜섬웨어 탐지는 지금 어디까지 왔나
 
@@ -50,7 +52,7 @@ categories:
 
 ---
 
-## 2. 저자들이 제안한 핵심 접근 방식
+## 4. 저자들이 제안한 핵심 접근 방식
 
 ### 핵심 관찰 두 가지
 
@@ -107,7 +109,7 @@ ERW-Radar는 크게 세 모듈로 구성됩니다.
 
 ---
 
-## 3. 실험 결과와 드러난 한계
+## 5. 실험 결과와 드러난 한계
 
 ### 실험 환경
 
@@ -177,7 +179,7 @@ ERW-Radar는 크게 세 모듈로 구성됩니다.
 
 ---
 
-## 4. 느낀 점, 배운 점, 그리고 앞으로 할 것
+## 6. 느낀 점, 배운 점, 그리고 앞으로 할 것
 
 ### 느낀 점과 배운 점
 
