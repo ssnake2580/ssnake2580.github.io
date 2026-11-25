@@ -1,0 +1,2 @@
+[2m2026-11-25T02:27:14.969247Z[0m [32m INFO[0m [2mmcp_server_gdb[0m[2m:[0m Starting MCP GDB Server on port 8080
+[2m2026-11-25T02:27:15.375920Z[0m [32m INFO[0m [2mmcp_core::protocol[0m[2m:[0m Received notification: "notifications/initialized"

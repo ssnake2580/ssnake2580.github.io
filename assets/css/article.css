@@ -1,4 +1,10 @@
 /* Center the reading column for every post, retaining the site theme. */
+body.article-page {
+  --article-table-border: #fff;
+}
+body.article-page:not(.dark-theme) {
+  --article-table-border: #172638;
+}
 body.article-page main {
   width: 100%;
   max-width: 960px;
@@ -11,6 +17,85 @@ body.article-page .post-body {
 }
 body.article-page .post-body p {
   text-align: left;
+}
+body.article-page .post-body table,
+body.article-page .post-body table th,
+body.article-page .post-body table td {
+  background-color: transparent;
+  color: var(--terminal-text);
+}
+body.article-page .post-body table {
+  display: table;
+  width: 100%;
+  max-width: 100%;
+  table-layout: auto;
+  border: 1px solid var(--article-table-border);
+}
+body.article-page .post-body table:has(thead th:nth-child(2):last-child) tr > :first-child {
+  width: 28%;
+}
+body.article-page .post-body table,
+body.article-page .post-body table thead {
+  box-shadow: none;
+}
+body.article-page .post-body table th,
+body.article-page .post-body table td {
+  border-width: 1px;
+  border-color: var(--article-table-border);
+  overflow-wrap: anywhere;
+}
+body.article-page .post-body table strong {
+  color: var(--terminal-text);
+}
+/* The base theme pulls these blocks upward with a negative top margin. */
+body.article-page .post-body p + div,
+body.article-page .post-body p + pre,
+body.article-page .post-body p + blockquote,
+body.article-page .post-body div + div,
+body.article-page .post-body div + blockquote {
+  margin-top: 1rem;
+}
+body.article-page .erw-system-code {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  margin: 1rem 0 2rem;
+  border: 1px solid #303030;
+  border-radius: 12px;
+  background: #1b1b1b;
+}
+body.article-page .erw-system-code * {
+  margin: 0;
+}
+body.article-page .erw-system-scroll {
+  width: 100%;
+  overflow-x: auto;
+  scrollbar-color: #6b6b6b #1b1b1b;
+}
+body.article-page .erw-system-code pre {
+  display: block;
+  width: max-content;
+  min-width: 100%;
+  max-width: none;
+  padding: 1.25rem;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+body.article-page .erw-system-code code {
+  display: block;
+  position: static;
+  top: auto;
+  width: max-content;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #e5e7eb;
+  font: 500 clamp(.8rem, .9vw, .875rem)/1.6 ui-monospace, SFMono-Regular, Consolas, monospace;
+  vertical-align: baseline;
+  white-space: pre;
 }
 body.article-page .post-category-list {
   display: inline-block;
@@ -44,8 +129,18 @@ body.article-page .post-meta-divider {
 }
 body.article-page .page-heading h1 {
   margin-top: 0;
+  font-size: clamp(1.65rem, 2vw, 2rem);
+  line-height: 1.4;
 }
 @media (max-width: 600px) {
+  body.article-page .post-body table {
+    display: block;
+    overflow-x: auto;
+  }
+  body.article-page .post-body table th,
+  body.article-page .post-body table td {
+    white-space: nowrap;
+  }
   body.article-page .post-category-list {
     margin-bottom: 40px;
   }
