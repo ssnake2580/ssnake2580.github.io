@@ -18,6 +18,10 @@ body.article-page .post-body {
 body.article-page .post-body p {
   text-align: left;
 }
+body.article-page .post-body h3.ids-ips-subheading {
+  font-size: clamp(1.5rem, 2.6vw, 1.625rem);
+  line-height: 1.35;
+}
 body.article-page .post-body table,
 body.article-page .post-body table th,
 body.article-page .post-body table td {
