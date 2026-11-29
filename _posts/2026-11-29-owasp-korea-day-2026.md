@@ -31,17 +31,19 @@ Team N1TRO에서 진행한 커뮤니티 세션인 '니트로 팀 소개 및 팀�
 
 ## 점심시간
 
-![점심]({{ '/assets/img/posts/owasp-korea-day-2026/image5.png' | relative_url }})
-
-점심을 먹기 위해 컨퍼런스에 같이 간 학교 프론티어 사람들과 음식점을 찾아보았습니다. "와, 강남 물가 비싸다" 하던 도중 프론티어 자유 채팅방에 올라온 크라이치즈버거 가게를 보고 출발하였습니다. 가게에 도착하니 프론티어 사람들이 많이 있었습니다.
+<div class="owasp-photo-text">
+  <img src="{{ '/assets/img/posts/owasp-korea-day-2026/image5.png' | relative_url }}" alt="점심으로 먹은 햄버거와 감자튀김">
+  <p>점심을 먹기 위해 컨퍼런스에 같이 간 학교 프론티어 사람들과 음식점을 찾아보았습니다. "와, 강남 물가 비싸다" 하던 도중 프론티어 자유 채팅방에 올라온 크라이치즈버거 가게를 보고 출발하였습니다. 가게에 도착하니 프론티어 사람들이 많이 있었습니다.</p>
+</div>
 
 ## hackyboiz 익스플로잇 모의고사
 
 ![hackyboiz 익스플로잇 모의고사 1]({{ '/assets/img/posts/owasp-korea-day-2026/image6.png' | relative_url }})
 
-![hackyboiz 익스플로잇 모의고사 2]({{ '/assets/img/posts/owasp-korea-day-2026/image7.png' | relative_url }})
-
-원래 점심을 먹고 메인 세션인 'LLM으로 제로데이' 세션을 들으려고 계획했습니다. 그러나 점심을 늦게 먹고 와서 hackyboiz 익스플로잇 모의고사를 풀었습니다. 시험지에 사전 지식이 없어도 제시문을 읽으면 풀 수 있다고 쓰여 있어서 기대하고 풀어 보았습니다. 하지만 시간이 부족해서 다 풀지는 못했습니다. 모의고사를 풀면서 익스플로잇이 무엇인지 조금이나마 알 수 있는 계기가 되었습니다.
+<div class="owasp-photo-text">
+  <img src="{{ '/assets/img/posts/owasp-korea-day-2026/image7.png' | relative_url }}" alt="hackyboiz 익스플로잇 모의고사 시험지">
+  <p>원래 점심을 먹고 메인 세션인 'LLM으로 제로데이' 세션을 들으려고 계획했습니다. 그러나 점심을 늦게 먹고 와서 hackyboiz 익스플로잇 모의고사를 풀었습니다. 시험지에 사전 지식이 없어도 제시문을 읽으면 풀 수 있다고 쓰여 있어서 기대하고 풀어 보았습니다. 하지만 시간이 부족해서 다 풀지는 못했습니다. 모의고사를 풀면서 익스플로잇이 무엇인지 조금이나마 알 수 있는 계기가 되었습니다.</p>
+</div>
 
 ## 커뮤니티 부스
 

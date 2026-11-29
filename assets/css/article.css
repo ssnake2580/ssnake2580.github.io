@@ -18,6 +18,21 @@ body.article-page .post-body {
 body.article-page .post-body p {
   text-align: left;
 }
+body.article-page .post-body .owasp-photo-text {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: start;
+  gap: 1.5rem;
+  margin: 1rem 0 2rem;
+}
+body.article-page .post-body .owasp-photo-text img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+body.article-page .post-body .owasp-photo-text p {
+  margin: 0;
+}
 body.article-page .post-body h3.ids-ips-subheading {
   font-size: clamp(1.5rem, 2.6vw, 1.625rem);
   line-height: 1.35;
@@ -137,6 +152,10 @@ body.article-page .page-heading h1 {
   line-height: 1.4;
 }
 @media (max-width: 600px) {
+  body.article-page .post-body .owasp-photo-text {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
   body.article-page .post-body table {
     display: block;
     overflow-x: auto;
