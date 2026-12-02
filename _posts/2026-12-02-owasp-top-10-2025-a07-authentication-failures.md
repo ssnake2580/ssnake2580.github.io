@@ -130,9 +130,8 @@ A 쇼핑몰에서 회원 정보가 유출됐다. 공격자는 그 목록을 가�
 8. **로그 기록과 모니터링**: 로그인 실패, 비정상 접근을 기록하고 Wazuh 같은 도구로 경고를 받는다.
 9. **검증된 인증 프레임워크 사용**: 인증 로직을 직접 처음부터 만들기보다 검증된 라이브러리를 쓰는 것이 안전하다.
 
-<br>
-
 ## 참고 자료
+{: .a07-references }
 
 - [OWASP Top 10:2025 공식 목록](https://top10.owasp.org/2025/)
 - [OWASP A07:2025 Authentication Failures 공식 문서](https://top10.owasp.org/2025/A07_2025-Authentication_Failures/)

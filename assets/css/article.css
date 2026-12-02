@@ -18,6 +18,9 @@ body.article-page .post-body {
 body.article-page .post-body p {
   text-align: left;
 }
+body.article-page .post-body h2.a07-references {
+  margin-top: 1rem;
+}
 body.article-page .post-body .owasp-photo-text {
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
